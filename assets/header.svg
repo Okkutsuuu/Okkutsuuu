@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="212" viewBox="0 0 1080 212" role="img" aria-label="Jorge Gonzalez — Product design and AI software">
+<rect width="1080" height="212" fill="#F8F5ED"/>
+<g fill="#15171B" font-family="Arial, sans-serif">
+<text x="45" y="103" font-size="70" font-weight="700" letter-spacing="-1">Jorge Gonzalez</text>
+<text x="49" y="153" font-size="27">Product design and AI software</text>
+</g>
+<g fill="#143BC9" transform="translate(906 106) rotate(-15)">
+<rect x="-24" y="-136" width="48" height="272" transform="rotate(0)"/>
+<rect x="-24" y="-136" width="48" height="272" transform="rotate(45)"/>
+<rect x="-24" y="-136" width="48" height="272" transform="rotate(90)"/>
+<rect x="-24" y="-136" width="48" height="272" transform="rotate(135)"/>
+</g>
+<circle cx="719" cy="152" r="22" fill="#EE4822"/>
+</svg>
