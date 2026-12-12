@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="88" viewBox="0 0 960 88" role="img" aria-label="Epitaph predicts the next ten seconds. King Crimson erases them.">
+  <style>
+    text { font: bold 19px monospace; letter-spacing: 2px; fill: #ffeeda }
+    .skip { animation: skip 6s infinite }
+    .trace { animation: trace 6s infinite }
+    @keyframes skip {0%,22%,96%,100% {transform:translateX(0)} 23%,88% {transform:translateX(374px)}}
+    @keyframes trace {0%,22%,96%,100% {opacity:1} 23%,88% {opacity:0}}
+    @media (prefers-reduced-motion: reduce) {.trace,.skip {animation:none}}
+  </style>
+  <defs>
+    <pattern id="ticks" width="37.4" height="36" patternUnits="userSpaceOnUse" x="293" y="26">
+      <path stroke="#ff497d" stroke-width="3" d="M1.5 3v30"/>
+      <path stroke="#bd385c" stroke-width="2" d="M10 13v10m9-10v10m9-10v10"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="88" fill="#22030f"/>
+  <path stroke="#94304b" d="M24 44h18m224 0h428m224 0h18"/>
+  <text x="61" y="51">EPITAPH</text>
+  <text x="242" y="51" text-anchor="end" style="fill:#ff558a">00s</text>
+  <text x="704" y="51" style="fill:#ff558a">10s</text>
+  <text x="909" y="51" text-anchor="end">TIME ERASED</text>
+  <rect class="trace" x="293" y="26" width="374" height="36" fill="url(#ticks)"/>
+  <path fill="#ff497d" d="M667 30l8 14-8 14-8-14zM293 30l8 14-8 14-8-14z"/>
+  <path class="skip" fill="#bdff70" d="M293 23l11 21-11 21-11-21z"/>
+</svg>
